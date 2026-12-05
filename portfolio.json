@@ -20,7 +20,7 @@
      "ai": ["Claude Code"], "url": "https://my-metrics-2-indol.vercel.app/", "img": "img/w5.png"},
     {"week": 6, "title": "판정 레이어", "line": "캠페인 주간 보고에 변화 판정 · 기여도 분석 · A/B 실험 판정 · 필요 표본 크기를 붙이고, 원본에서 다시 세는 검증을 통과해야 게시한다",
      "judgment": "끝난 실험의 판정 기준(MDE 10%)은 그대로 두고 재실험용 값은 따로 두었고, 날짜가 빈 배치는 적재했다가 되돌려 게시하지 않았다",
-     "ai": ["Claude Code (서브에이전트 통계검산관)", "DuckDB", "statistical-analysis 스킬"], "url": "https://site-weld-sigma-55.vercel.app/"}
+     "ai": ["Claude Code (서브에이전트 통계검산관)", "DuckDB", "statistical-analysis 스킬"], "url": "https://site-weld-sigma-55.vercel.app/", "img": "img/w6.png"}
   ],
   "proposal": null
 }
