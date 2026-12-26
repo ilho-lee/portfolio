@@ -20,7 +20,10 @@
      "ai": ["Claude Code"], "url": "https://my-metrics-2-indol.vercel.app/", "img": "img/w5.png"},
     {"week": 6, "title": "사업실적보고서", "line": "사업 주간, 원간 보고서. 월별, 영업대표, 제품별 실적 등 변화 판정 · 기여도 분석 · A/B 실험 판정 · 필요 표본 크기를 붙이고, 원본에서 다시 세는 검증을 통과해야 게시한다",
      "judgment": "끝난 실험의 판정 기준(MDE 10%)은 그대로 두고 재실험용 값은 따로 두었고, 날짜가 빈 배치는 적재했다가 되돌려 게시하지 않았다",
-     "ai": ["Claude Code (서브에이전트 통계검산관)", "DuckDB", "statistical-analysis 스킬"], "url": "https://site-weld-sigma-55.vercel.app/", "img": "img/w6.png"}
+     "ai": ["Claude Code (서브에이전트 통계검산관)", "DuckDB", "statistical-analysis 스킬"], "url": "https://site-weld-sigma-55.vercel.app/", "img": "img/w6.png"},
+    {"week": 7, "title": "사업실적 대시보드", "line": "주간 실적과 남은 검수 일정으로 이번 주 매출을 대응 없이 · 대응함 두 갈래로 예상하고, 연간 목표까지 남은 차이를 보여 줍니다. https://my-analytics-site-two.vercel.app/",
+     "judgment": "12월 목표를 지금 속도로 달성하는지 대시보드가 답하게 한다",
+     "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-site-two.vercel.app/", "img": "img/w7.png"}
   ],
   "proposal": null
 }
