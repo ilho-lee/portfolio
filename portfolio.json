@@ -26,7 +26,10 @@
      "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-site-two.vercel.app/", "img": "img/w7.png"},
     {"week": 8, "title": "사업실적 월간보고", "line": "이번 달 핵심 지표를 지난 달과 평소 출렁임에 견주어 판정하고, 같은 스냅샷으로 만든 월간 보고서를 PDF로 받거나 인쇄하게 합니다. https://my-analytics-site-t3c1.vercel.app/",
      "judgment": "대시보드를 팀장이 매주 받아 보는 회사 보고 화면과 보고서 인쇄",
-     "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-site-t3c1.vercel.app/", "img": "img/w8.png"}
+     "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-site-t3c1.vercel.app/", "img": "img/w8.png"},
+    {"week": 9, "title": "AI 아키텍처 연구소", "line": "요구사항을 넣으면 연구팀장이 자료 조사 · 구조 분석 · 아키텍처 설계 · 솔루션 · 사업관리 · 검수 직원에게 일을 나눠 맡기고, 검수를 통과한 산출물만 결재함에 올립니다. (판정 대시보드: 로컬에서만 실행)",
+     "judgment": "AI관련 연구 및 사업요구시 내용을 분석하여 연구결과를 알려줌",
+     "ai": ["Claude Code", "Vercel"], "url": "", "img": "img/w9.png"}
   ],
   "proposal": null
 }
