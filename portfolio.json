@@ -23,7 +23,10 @@
      "ai": ["Claude Code (서브에이전트 통계검산관)", "DuckDB", "statistical-analysis 스킬"], "url": "https://site-weld-sigma-55.vercel.app/", "img": "img/w6.png"},
     {"week": 7, "title": "사업실적 대시보드", "line": "주간 실적과 남은 검수 일정으로 이번 주 매출을 대응 없이 · 대응함 두 갈래로 예상하고, 연간 목표까지 남은 차이를 보여 줍니다. https://my-analytics-site-two.vercel.app/",
      "judgment": "12월 목표를 지금 속도로 달성하는지 대시보드가 답하게 한다",
-     "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-site-two.vercel.app/", "img": "img/w7.png"}
+     "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-site-two.vercel.app/", "img": "img/w7.png"},
+    {"week": 8, "title": "사업실적 월간보고", "line": "이번 달 핵심 지표를 지난 달과 평소 출렁임에 견주어 판정하고, 같은 스냅샷으로 만든 월간 보고서를 PDF로 받거나 인쇄하게 합니다. https://my-analytics-site-t3c1.vercel.app/",
+     "judgment": "대시보드를 팀장이 매주 받아 보는 회사 보고 화면과 보고서 인쇄",
+     "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-site-t3c1.vercel.app/", "img": "img/w8.png"}
   ],
   "proposal": null
 }
